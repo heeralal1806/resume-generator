@@ -1,0 +1,53 @@
+ANWAR SHAIK
+anwarsk9392@gmail.com | (+91) 9392808372
+https://github.com/Anwarsk9 https://www.linkedin.com/in/anwarsk9
+PROFESSIONAL SUMMARY
+Full-Stack MERN Developer and MCA student with hands-on experience building scalable web applica ons using
+MongoDB, Express.js, React.js, and Node.js. Experienced in developing and integra ng RESTful APIs, implemen ng
+authen ca on, debugging cross-layer issues, and op mizing performance. Strong understanding of core JavaScript
+concepts and collabora ve Git workflows. Eager to contribute to real-world development teams and con nuously
+improve through prac cal experience.
+TECHNICAL SKILLS
+MERN Stack: MongoDB, Express.js, React.js, Node.js
+Frontend Development
+React.js, Next.js, HTML5, CSS3, JavaScript (ES6+), Tailwind CSS, Responsive Design (Flexbox, Grid), DOM Manipula on
+Backend Development
+Node.js, Express.js, RESTful API Development, Middleware Implementa on, Authen ca on & Authoriza on
+Database Management: MongoDB (CRUD, Aggrega on, Schema Design), MySQL
+Debugging & Tes ng: API Tes ng with Postman, Error Handling, Performance Op miza on, Cross-Layer Debugging
+Tools & Deployment: Git, GitHub, Prisma ORM, Environment Configura on
+Programming Languages: JavaScript, Java, Python
+PROJECTS
+Alpha Links – MERN-Based Link Aggregation Platform
+● Developed full-stack web applica on using MongoDB, Express.js, React.js, and Node.js.
+● Built and integrated RESTful APIs for dynamic content management.
+● Worked on both frontend and backend feature development.
+● Debugged API errors and op mized applica on performance.
+● Implemented Google OAuth authen ca on and protected routes.
+Homely Hub – Full-Stack Accommodation Platform
+● Designed and developed backend REST APIs using Node.js and Express.js.
+● Integrated MongoDB for scalable data management.
+● Implemented CRUD opera ons and tested APIs using Postman.
+● Resolved frontend-backend integra on bugs and improved response eﬃciency.
+ION – Intelligent AI-Powered CLI Platform
+● Designed modular Node.js architecture for scalable command handling.
+● Integrated external AI APIs and PostgreSQL database using Prisma ORM.
+● Implemented OAuth 2.0 authen ca on and structured input valida on.
+ACHIEVEMENTS
+● Secured 2nd Prize in 24-Hour Na onal Level Hackathon (Google Developer Groups On-Campus NECN).
+● Led architecture design, task alloca on, teamwork coordina on, and final deployment
+EDUCATION
+● MCA, JNTU Anantapur ̶ 2024‒2026
+● Bachelor of Science in Computer Science, VSU Nellore, AP. Scored 92% | 2021-2024
+
+About the work from home job/internship
+Selected intern's day-to-day responsibilities:
+1. Create and maintain websites and web applications for Itzfizz and its clients
+2. Learn and implement best practices in web development, including Html, CSS, javascript, GSAP & other relevant technologies.
+3. Collaborate with designers to turn creative visions into functional web designs
+4. Troubleshoot and debug technical issues to ensure smooth website functionality
+5. Work proficiently with WordPress and Shopify platforms to build and customize websites and online stores.
+6. Optimize website performance, speed, and responsiveness.
+7. Participate in team meetings and brainstorming sessions to contribute ideas and learn from experienced professionals.
+Skill(s) required
+Bootstrap CSS HTML JavaScript MySQL PHP React WordPress
